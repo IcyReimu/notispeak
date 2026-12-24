@@ -14,9 +14,9 @@ Announce Notifications from iPhone and AirPods, for any Android phone and any he
 
 [**Download the latest APK**](https://github.com/icyreimu/notispeak/releases/latest)
 
-<img src="docs/light.png" width="260" alt="Settings screen in light mode">&nbsp;&nbsp;
-<img src="docs/options.png" width="260" alt="Options for when to announce">&nbsp;&nbsp;
-<img src="docs/dark.png" width="260" alt="App list in dark mode">
+<img src="docs/light.png" width="31%" alt="Settings screen in light mode">
+<img src="docs/options.png" width="31%" alt="Options for when to announce">
+<img src="docs/dark.png" width="31%" alt="App list in dark mode">
 
 </div>
 
