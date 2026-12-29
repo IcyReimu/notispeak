@@ -1,16 +1,16 @@
-<p align="center">
-  <img src="docs/icon.svg" width="96" alt="NotiSpeak">
-</p>
+<div align="center">
 
-<p align="center">
-  Reads your notifications aloud, like Announce Notifications on iPhone, with any headphones.
-</p>
+<img src="docs/icon.svg" width="96" alt="">
 
-<p align="center">
-  <a href="https://github.com/icyreimu/notispeak/releases/latest"><b>Download the latest release</b></a>
-</p>
+# NotiSpeak
 
-![Settings screen in light mode](docs/light.png)
+Reads your notifications aloud, like Announce Notifications on iPhone, with any headphones.
+
+<img src="docs/light.png" width="31%" alt="Settings screen in light mode">
+<img src="docs/options.png" width="31%" alt="Options for when to announce">
+<img src="docs/dark.png" width="31%" alt="App list in dark mode">
+
+</div>
 
 You hear "From Alex on Discord. Are you free tonight?" If another arrives straight after, it starts with "And from".
 
@@ -24,11 +24,6 @@ You hear "From Alex on Discord. Are you free tonight?" If another arrives straig
 - Works with any offline voice, with adjustable speed, pitch and delay
 - Quick Settings tile to pause and resume
 - No internet permission, so nothing leaves your phone
-
-<p align="center">
-  <img src="docs/options.png" width="45%" alt="Options for when to announce">
-  <img src="docs/dark.png" width="45%" alt="App list in dark mode">
-</p>
 
 ## Install
 
