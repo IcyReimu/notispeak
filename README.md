@@ -20,8 +20,6 @@
   <img src="docs/apps.png" width="40%" alt="Choosing which apps are announced">
 </p>
 
-Example: a Discord message from Alex is read out as "From Alex on Discord. Are you free tonight?" If a second message arrives straight after, it begins "And from", so you know it's a new one.
-
 ## Features
 
 - Choose which apps are announced
