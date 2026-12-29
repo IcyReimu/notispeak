@@ -16,9 +16,8 @@
 </p>
 
 <p align="center">
-  <img src="docs/light.png" width="31%" alt="Settings screen in light mode">
-  <img src="docs/options.png" width="31%" alt="Options for when to announce">
-  <img src="docs/dark.png" width="31%" alt="App list in dark mode">
+  <img src="docs/settings.png" width="40%" alt="NotiSpeak settings">
+  <img src="docs/apps.png" width="40%" alt="Choosing which apps are announced">
 </p>
 
 Example: a Discord message from Alex is read out as "From Alex on Discord. Are you free tonight?" If a second message arrives straight after, it begins "And from", so you know it's a new one.
