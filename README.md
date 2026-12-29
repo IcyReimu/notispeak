@@ -1,16 +1,25 @@
-<div align="center">
+<p align="center">
+  <img src="docs/icon.svg" width="92" alt="NotiSpeak" align="middle">
+  &nbsp;&nbsp;&nbsp;
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/wordmark-dark-v1.png">
+    <img src="docs/wordmark-light-v1.png" width="160" alt="NotiSpeak" align="middle">
+  </picture>
+</p>
 
-<img src="docs/icon.svg" width="96" alt="">
+<p align="center">
+  Reads your notifications aloud, like Announce Notifications on iPhone, with any headphones.
+</p>
 
-# NotiSpeak
+<p align="center">
+  <a href="https://github.com/icyreimu/notispeak/releases/latest"><b>Download the latest release</b></a>
+</p>
 
-Reads your notifications aloud, like Announce Notifications on iPhone, with any headphones.
-
-<img src="docs/light.png" width="31%" alt="Settings screen in light mode">
-<img src="docs/options.png" width="31%" alt="Options for when to announce">
-<img src="docs/dark.png" width="31%" alt="App list in dark mode">
-
-</div>
+<p align="center">
+  <img src="docs/light.png" width="31%" alt="Settings screen in light mode">
+  <img src="docs/options.png" width="31%" alt="Options for when to announce">
+  <img src="docs/dark.png" width="31%" alt="App list in dark mode">
+</p>
 
 You hear "From Alex on Discord. Are you free tonight?" If another arrives straight after, it starts with "And from".
 
