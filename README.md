@@ -27,9 +27,9 @@ You hear "From Alex on Discord. Are you free tonight?" If another arrives straig
 
 ## Install
 
-Needs Android 8.1 or newer.
+Requires Android 8.1 or newer.
 
-1. Download `NotiSpeak.apk` from the [latest release](https://github.com/icyreimu/notispeak/releases/latest) and open it.
+1. **[Download for Android](https://github.com/icyreimu/notispeak/releases/latest)**, then open `NotiSpeak.apk`.
 2. Turn on notification access when asked.
 3. Choose your apps.
 
