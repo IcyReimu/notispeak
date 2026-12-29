@@ -21,7 +21,7 @@
   <img src="docs/dark.png" width="31%" alt="App list in dark mode">
 </p>
 
-A Discord message from Alex is read out as "From Alex on Discord. Are you free tonight?" If a second message arrives straight after, it begins "And from", so you know it's a new one.
+Example: a Discord message from Alex is read out as "From Alex on Discord. Are you free tonight?" If a second message arrives straight after, it begins "And from", so you know it's a new one.
 
 ## Features
 
